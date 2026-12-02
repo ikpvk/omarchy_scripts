@@ -40,6 +40,9 @@ hl.unbind("SUPER + P")
 o.bind("SUPER + P", "ovd", "/home/nausica/Downloads/softwares/open_video_downloader/Open.Video.Downloader_3.2.1_amd64.AppImage")
 hl.unbind("SUPER + SHIFT + F")
 o.bind("SUPER + SHIFT + F", "File manager", "nautilus --new-window /home/nausica/Downloads")
+-- Was Omarchy's Apps launcher (omarchy-shell omarchy.dock apps).
+hl.unbind("SUPER + ALT + SPACE")
+o.bind("SUPER + ALT + SPACE", "Vicinae", "/home/nausica/.local/bin/vicinae toggle")
 
 -- Works in per-monitor slots (1-5), not raw workspace ids: each monitor owns a
 -- block of ten ids (eDP-1 1-10, DP-3 11-20), so raw ids would pull another
